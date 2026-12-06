@@ -220,3 +220,7 @@ python -m kutsal_esik bib --export
 Bu proje tüm insanlığın ortak mirasına adanmıştır. Katkı sağlamak, yeni alıntılar eklemek veya makaleleri geliştirmek için lütfen [**CONTRIBUTING.md**](CONTRIBUTING.md) ve [**CODE_OF_CONDUCT.md**](CODE_OF_CONDUCT.md) belgelerini inceleyiniz.
 
 Bu proje **[MIT Lisansı](LICENSE)** kapsamında açık kaynaklı olarak yayımlanmıştır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
